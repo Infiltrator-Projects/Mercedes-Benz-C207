@@ -51,4 +51,4 @@ Each car has a detailed model for close views and a simplified model for distanc
 
 Each variant has custom sound settings based on its transmission ratios. The seven- and nine-speed sound transitions still need in-game verification.
 
-[Steam Workshop item 3856017994](https://steamcommunity.com/sharedfiles/filedetails/?id=3856017994) · [Collection configuration](./workshopconfig.ini)
+[Collection configuration](./workshopconfig.ini)
