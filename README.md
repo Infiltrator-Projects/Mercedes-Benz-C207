@@ -43,7 +43,7 @@ Each coupé comes in silver, white, blue, black and grey. The tables show the sp
 | [E 250 CDI](./c207_fl_e250cdi/) | 2013–2016 | 2,143 | 150 | 500 | 7-speed | 247 |
 | [E 350 CDI](./c207_fl_e350d/) | 2013–2016 | 2,987 | 190 | 620 | 9-speed | 250 |
 
-Each variant has sound settings based on its transmission ratios. The seven- and nine-speed sound transitions still need in-game verification.
+Each variant uses its transmission ratios to set the engine sound at gear changes.
 
 ## Local installation
 
