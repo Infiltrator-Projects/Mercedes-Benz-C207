@@ -1,14 +1,14 @@
 # Mercedes-Benz E-Class Coupé (C207)
 
-A vehicle collection developed by [Infiltrator](https://github.com/Infiltrator-Projects) for *Workers & Resources: Soviet Republic*.
+Developed by [Infiltrator Projects](https://github.com/Infiltrator-Projects) for *Workers & Resources: Soviet Republic*.
 
-Our collection includes 23 German-market C207 variants from 2009 to 2016. The 11 original coupés feature split headlamps. The 12 facelift models have single headlamp housings, a revised grille and distinct rear lights.
+This collection includes 23 German-market coupés from 2009 to 2016. The 11 original models have split headlamps. The 12 facelift models have single headlamp housings, a revised grille and different rear lights.
 
 ![Original and facelift Mercedes-Benz C207 coupés in silver](./previewimage.png)
 
 ## Vehicle range
 
-Select a model to open its vehicle files. The tables show the specifications used in this mod.
+Each coupé comes in silver, white, blue, black and grey. The tables show the specifications used in the game.
 
 ### Original series · 2009–2013
 
@@ -43,12 +43,12 @@ Select a model to open its vehicle files. The tables show the specifications use
 | [E 250 CDI](./c207_fl_e250cdi/) | 2013–2016 | 2,143 | 150 | 500 | 7-speed | 247 |
 | [E 350 CDI](./c207_fl_e350d/) | 2013–2016 | 2,987 | 190 | 620 | 9-speed | 250 |
 
-## Textures and sound
+Each variant has sound settings based on its transmission ratios. The seven- and nine-speed sound transitions still need in-game verification.
 
-Both series use 2048 × 2048 DDS textures for the bodywork, lights, grilles, wheels and glass. The collection includes silver, white, blue, black and grey finishes.
+## Local installation
 
-Each car has a detailed model for close views and a simplified model for distance. Both use the same texture. Keep `main.nmf`, `lod1.nmf` and `obsidian.dds` together when updating a vehicle so the details line up at both distances.
+1. [Download the complete pack](https://github.com/Infiltrator-Projects/Mercedes-Benz-C207/archive/refs/heads/main.zip) and extract the ZIP.
+2. Rename the extracted folder containing `workshopconfig.ini` to `900000207`.
+3. Place that folder in `SovietRepublic/media_soviet/workshop_wip/`.
 
-Each variant has custom sound settings based on its transmission ratios. The seven- and nine-speed sound transitions still need in-game verification.
-
-[Collection configuration](./workshopconfig.ini)
+The [pack configuration](./workshopconfig.ini) should be directly inside `900000207`, alongside the vehicle folders.
