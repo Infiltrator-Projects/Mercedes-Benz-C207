@@ -1,0 +1,952 @@
+{
+  "id": "900000207",
+  "repo": "Mercedes-Benz-C207",
+  "pack": "C207",
+  "series": 207,
+  "brand": "MB",
+  "mark": "C207",
+  "title": "Mercedes-Benz C207",
+  "note": "Mercedes-Benz C207 covers 23 configurations with in-game availability spanning 2009–2016. Individual variants retain their own years, power, speed, weight and capacity.",
+  "description": "Mercedes-Benz C207 covers 23 configurations with in-game availability spanning 2009–2016. Individual variants retain their own years, power, speed, weight and capacity.",
+  "tags": [
+    "2"
+  ],
+  "gears": 4,
+  "rpm": 24,
+  "cylinders": 4,
+  "vehicles": {
+    "c207_e200": {
+      "name": "Mercedes-Benz E 200 Coupe (C207)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 200 Coupe (C207)\"",
+        "$DESCRIPTION_STR \"1796 cc petrol; 135 kW; 270 Nm; 5-speed automatic (722.6); 237 km/h; 2010-2013. Representative configuration.\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 237",
+        "$MOVEMENT_POWER_KW 135",
+        "$MOVEMENT_EMPTY_WEIGHT 1.585",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.47100 0.23000 -2.32000",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2010 2013",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 5,
+      "speed": 237,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "gears": [
+        49.8,
+        81.29,
+        132.02,
+        196.71,
+        237.0
+      ]
+    },
+    "c207_e250": {
+      "name": "Mercedes-Benz E 250 Coupe (C207)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 250 Coupe (C207)\"",
+        "$DESCRIPTION_STR \"1796 cc petrol; 150 kW; 310 Nm; 5-speed automatic (722.6); 247 km/h; 2009-2013. Representative configuration.\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 247",
+        "$MOVEMENT_POWER_KW 150",
+        "$MOVEMENT_EMPTY_WEIGHT 1.585",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.47100 0.23000 -2.32000",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2009 2013",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 5,
+      "speed": 247,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "gears": [
+        51.9,
+        84.71,
+        137.59,
+        205.01,
+        247.0
+      ]
+    },
+    "c207_e300": {
+      "name": "Mercedes-Benz E 300 Coupe (C207)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 300 Coupe (C207)\"",
+        "$DESCRIPTION_STR \"3498 cc petrol; 185 kW; 340 Nm; 7-speed automatic (722.9); 250 km/h; 2011-2013. Representative configuration.\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 185",
+        "$MOVEMENT_EMPTY_WEIGHT 1.660",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.47100 0.23000 -2.32000",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2011 2013",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 5,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "gears": [
+        41.58,
+        63.66,
+        94.74,
+        133.04,
+        182.0,
+        221.95,
+        250.0
+      ]
+    },
+    "c207_e350_cgi": {
+      "name": "Mercedes-Benz E 350 3.5 (215 kW) Coupe (C207)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 350 3.5 (215 kW) Coupe (C207)\"",
+        "$DESCRIPTION_STR \"3498 cc petrol; 215 kW; 365 Nm; 7-speed automatic (722.9); 250 km/h; 2009-2011. Representative configuration.\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 215",
+        "$MOVEMENT_EMPTY_WEIGHT 1.685",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.47100 0.23000 -2.32000",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2009 2011",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 5,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "gears": [
+        41.58,
+        63.66,
+        94.74,
+        133.04,
+        182.0,
+        221.95,
+        250.0
+      ]
+    },
+    "c207_e350": {
+      "name": "Mercedes-Benz E 350 3.5 (225 kW) Coupe (C207)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 350 3.5 (225 kW) Coupe (C207)\"",
+        "$DESCRIPTION_STR \"3498 cc petrol; 225 kW; 370 Nm; 7-speed automatic (722.9); 250 km/h; 2011-2013. Representative configuration.\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 225",
+        "$MOVEMENT_EMPTY_WEIGHT 1.660",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.47100 0.23000 -2.32000",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2011 2013",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 5,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "gears": [
+        41.58,
+        63.66,
+        94.74,
+        133.04,
+        182.0,
+        221.95,
+        250.0
+      ]
+    },
+    "c207_e500_55": {
+      "name": "Mercedes-Benz E 500 5.5 V8 Coupe (C207)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 500 5.5 V8 Coupe (C207)\"",
+        "$DESCRIPTION_STR \"5461 cc petrol; 285 kW; 530 Nm; 7-speed automatic (722.9); 250 km/h; 2009-2011. Representative configuration.\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 285",
+        "$MOVEMENT_EMPTY_WEIGHT 1.735",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.47100 0.23000 -2.32000",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2009 2011",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 5,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "gears": [
+        41.58,
+        63.66,
+        94.74,
+        133.04,
+        182.0,
+        221.95,
+        250.0
+      ]
+    },
+    "c207_e500": {
+      "name": "Mercedes-Benz E 500 4.7 V8 Coupe (C207)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 500 4.7 V8 Coupe (C207)\"",
+        "$DESCRIPTION_STR \"4663 cc petrol; 300 kW; 600 Nm; 7-speed automatic (722.9); 250 km/h; 2011-2013. Representative configuration.\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 300",
+        "$MOVEMENT_EMPTY_WEIGHT 1.765",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.47100 0.23000 -2.32000",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2011 2013",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 5,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "gears": [
+        41.58,
+        63.66,
+        94.74,
+        133.04,
+        182.0,
+        221.95,
+        250.0
+      ]
+    },
+    "c207_e220cdi": {
+      "name": "Mercedes-Benz E 220 CDI Coupe (C207)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 220 CDI Coupe (C207)\"",
+        "$DESCRIPTION_STR \"2143 cc diesel; 125 kW; 400 Nm; 5-speed automatic (722.6); 234 km/h; 2010-2013. Representative configuration.\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 234",
+        "$MOVEMENT_POWER_KW 125",
+        "$MOVEMENT_EMPTY_WEIGHT 1.660",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.47100 0.23000 -2.32000",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2010 2013",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 5,
+      "speed": 234,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "gears": [
+        53.95,
+        88.68,
+        137.74,
+        194.22,
+        234.0
+      ]
+    },
+    "c207_e250cdi": {
+      "name": "Mercedes-Benz E 250 CDI Coupe (C207)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 250 CDI Coupe (C207)\"",
+        "$DESCRIPTION_STR \"2143 cc diesel; 150 kW; 500 Nm; 5-speed automatic (722.6); 247 km/h; 2009-2013. Representative configuration.\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 247",
+        "$MOVEMENT_POWER_KW 150",
+        "$MOVEMENT_EMPTY_WEIGHT 1.690",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.47100 0.23000 -2.32000",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2009 2013",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 5,
+      "speed": 247,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "gears": [
+        56.95,
+        93.61,
+        145.4,
+        205.01,
+        247.0
+      ]
+    },
+    "c207_e350cdi_170": {
+      "name": "Mercedes-Benz E 350 CDI (170 kW) Coupe (C207)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 350 CDI (170 kW) Coupe (C207)\"",
+        "$DESCRIPTION_STR \"2987 cc diesel; 170 kW; 540 Nm; 7-speed automatic (722.9); 250 km/h; 2009-2011. Representative configuration.\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 170",
+        "$MOVEMENT_EMPTY_WEIGHT 1.760",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.47100 0.23000 -2.32000",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2009 2011",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 5,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "gears": [
+        41.58,
+        63.66,
+        94.74,
+        133.04,
+        182.0,
+        221.95,
+        250.0
+      ]
+    },
+    "c207_e350cdi": {
+      "name": "Mercedes-Benz E 350 CDI (195 kW) Coupe (C207)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 350 CDI (195 kW) Coupe (C207)\"",
+        "$DESCRIPTION_STR \"2987 cc diesel; 195 kW; 620 Nm; 7-speed automatic (722.9); 250 km/h; 2011-2013. Representative configuration.\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 195",
+        "$MOVEMENT_EMPTY_WEIGHT 1.760",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.47100 0.23000 -2.32000",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2011 2013",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 5,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "gears": [
+        41.58,
+        63.66,
+        94.74,
+        133.04,
+        182.0,
+        221.95,
+        250.0
+      ]
+    },
+    "c207_fl_e200": {
+      "name": "Mercedes-Benz E 200 Coupe (C207 Facelift)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 200 Coupe (C207 Facelift)\"",
+        "$DESCRIPTION_STR \"1991 cc petrol; 135 kW; 300 Nm; 7-speed automatic (722.9); 240 km/h; 2013-2016. Representative configuration.\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 240",
+        "$MOVEMENT_POWER_KW 135",
+        "$MOVEMENT_EMPTY_WEIGHT 1.605",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.47100 0.23000 -2.32000",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2013 2016",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 5,
+      "speed": 240,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "gears": [
+        39.92,
+        61.11,
+        90.95,
+        127.72,
+        174.72,
+        213.07,
+        240.0
+      ]
+    },
+    "c207_fl_e250": {
+      "name": "Mercedes-Benz E 250 Coupe (C207 Facelift)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 250 Coupe (C207 Facelift)\"",
+        "$DESCRIPTION_STR \"1991 cc petrol; 155 kW; 350 Nm; 7-speed automatic (722.9); 250 km/h; 2013-2016. Representative configuration.\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 155",
+        "$MOVEMENT_EMPTY_WEIGHT 1.615",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.47100 0.23000 -2.32000",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2013 2016",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 5,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "gears": [
+        41.58,
+        63.66,
+        94.74,
+        133.04,
+        182.0,
+        221.95,
+        250.0
+      ]
+    },
+    "c207_fl_e300": {
+      "name": "Mercedes-Benz E 300 Coupe (C207 Facelift)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 300 Coupe (C207 Facelift)\"",
+        "$DESCRIPTION_STR \"3498 cc petrol; 185 kW; 340 Nm; 7-speed automatic (722.9); 250 km/h; 2013-2014. Representative configuration.\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 185",
+        "$MOVEMENT_EMPTY_WEIGHT 1.660",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.47100 0.23000 -2.32000",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2013 2014",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 5,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "gears": [
+        41.58,
+        63.66,
+        94.74,
+        133.04,
+        182.0,
+        221.95,
+        250.0
+      ]
+    },
+    "c207_fl_e320": {
+      "name": "Mercedes-Benz E 320 Coupe (C207 Facelift)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 320 Coupe (C207 Facelift)\"",
+        "$DESCRIPTION_STR \"2996 cc petrol; 200 kW; 400 Nm; 7-speed automatic (722.9); 250 km/h; 2014-2016. Representative configuration.\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 200",
+        "$MOVEMENT_EMPTY_WEIGHT 1.690",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.47100 0.23000 -2.32000",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2014 2016",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 5,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "gears": [
+        41.58,
+        63.66,
+        94.74,
+        133.04,
+        182.0,
+        221.95,
+        250.0
+      ]
+    },
+    "c207_fl_e350": {
+      "name": "Mercedes-Benz E 350 Coupe (C207 Facelift)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 350 Coupe (C207 Facelift)\"",
+        "$DESCRIPTION_STR \"3498 cc petrol; 225 kW; 370 Nm; 7-speed automatic (722.9); 250 km/h; 2013-2014. Representative configuration.\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 225",
+        "$MOVEMENT_EMPTY_WEIGHT 1.660",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.47100 0.23000 -2.32000",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2013 2014",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 5,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "gears": [
+        41.58,
+        63.66,
+        94.74,
+        133.04,
+        182.0,
+        221.95,
+        250.0
+      ]
+    },
+    "c207_fl_e350_4matic": {
+      "name": "Mercedes-Benz E 350 4MATIC Coupe (C207 Facelift)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 350 4MATIC Coupe (C207 Facelift)\"",
+        "$DESCRIPTION_STR \"3498 cc petrol; 225 kW; 370 Nm; 7-speed automatic (722.9); 250 km/h; 2013-2015. Representative configuration.\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 225",
+        "$MOVEMENT_EMPTY_WEIGHT 1.775",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.47100 0.23000 -2.32000",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2013 2015",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 5,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "gears": [
+        41.58,
+        63.66,
+        94.74,
+        133.04,
+        182.0,
+        221.95,
+        250.0
+      ]
+    },
+    "c207_fl_e400": {
+      "name": "Mercedes-Benz E 400 3.0 V6 Coupe (C207 Facelift)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 400 3.0 V6 Coupe (C207 Facelift)\"",
+        "$DESCRIPTION_STR \"2996 cc petrol; 245 kW; 480 Nm; 7-speed automatic (722.9); 250 km/h; 2013-2014. Representative configuration.\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 245",
+        "$MOVEMENT_EMPTY_WEIGHT 1.740",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.47100 0.23000 -2.32000",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2013 2014",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 5,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "gears": [
+        41.58,
+        63.66,
+        94.74,
+        133.04,
+        182.0,
+        221.95,
+        250.0
+      ]
+    },
+    "c207_fl_e400_35": {
+      "name": "Mercedes-Benz E 400 3.5 V6 Coupe (C207 Facelift)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 400 3.5 V6 Coupe (C207 Facelift)\"",
+        "$DESCRIPTION_STR \"3498 cc petrol; 245 kW; 480 Nm; 7-speed automatic (722.9); 250 km/h; 2014-2016. Representative configuration.\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 245",
+        "$MOVEMENT_EMPTY_WEIGHT 1.740",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.47100 0.23000 -2.32000",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2014 2016",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 5,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "gears": [
+        41.58,
+        63.66,
+        94.74,
+        133.04,
+        182.0,
+        221.95,
+        250.0
+      ]
+    },
+    "c207_fl_e500": {
+      "name": "Mercedes-Benz E 500 Coupe (C207 Facelift)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 500 Coupe (C207 Facelift)\"",
+        "$DESCRIPTION_STR \"4663 cc petrol; 300 kW; 600 Nm; 7-speed automatic (722.9); 250 km/h; 2013-2016. Representative configuration.\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 300",
+        "$MOVEMENT_EMPTY_WEIGHT 1.765",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.47100 0.23000 -2.32000",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2013 2016",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 5,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "gears": [
+        41.58,
+        63.66,
+        94.74,
+        133.04,
+        182.0,
+        221.95,
+        250.0
+      ]
+    },
+    "c207_fl_e220cdi": {
+      "name": "Mercedes-Benz E 220 CDI Coupe (C207 Facelift)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 220 CDI Coupe (C207 Facelift)\"",
+        "$DESCRIPTION_STR \"2143 cc diesel; 125 kW; 400 Nm; 7-speed automatic (722.9); 234 km/h; 2013-2016. Representative configuration.\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 234",
+        "$MOVEMENT_POWER_KW 125",
+        "$MOVEMENT_EMPTY_WEIGHT 1.665",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.47100 0.23000 -2.32000",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2013 2016",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 5,
+      "speed": 234,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "gears": [
+        38.92,
+        59.58,
+        88.68,
+        124.53,
+        170.35,
+        207.75,
+        234.0
+      ]
+    },
+    "c207_fl_e250cdi": {
+      "name": "Mercedes-Benz E 250 CDI Coupe (C207 Facelift)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 250 CDI Coupe (C207 Facelift)\"",
+        "$DESCRIPTION_STR \"2143 cc diesel; 150 kW; 500 Nm; 7-speed automatic (722.9); 247 km/h; 2013-2016. Representative configuration.\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 247",
+        "$MOVEMENT_POWER_KW 150",
+        "$MOVEMENT_EMPTY_WEIGHT 1.690",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.47100 0.23000 -2.32000",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2013 2016",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 5,
+      "speed": 247,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "gears": [
+        41.08,
+        62.89,
+        93.61,
+        131.44,
+        179.82,
+        219.29,
+        247.0
+      ]
+    },
+    "c207_fl_e350d": {
+      "name": "Mercedes-Benz E 350 CDI Coupe (C207 Facelift)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 350 CDI Coupe (C207 Facelift)\"",
+        "$DESCRIPTION_STR \"2987 cc diesel; 190 kW; 620 Nm; 9-speed automatic (725.0); 250 km/h; 2013-2016. Representative configuration.\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 190",
+        "$MOVEMENT_EMPTY_WEIGHT 1.795",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.47100 0.23000 -2.32000",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2013 2016",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 5,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "gears": [
+        27.3,
+        45.08,
+        64.9,
+        90.46,
+        124.07,
+        150.25,
+        173.7,
+        209.55,
+        250.0
+      ]
+    }
+  },
+  "paints": {
+    "0": {
+      "rgb": "234568",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "1": {
+      "rgb": "d5dddb",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "2": {
+      "rgb": "21222b",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "3": {
+      "rgb": "8d2136",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "4": {
+      "rgb": "606579",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    }
+  }
+}
