@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz C207](previewimage.png)
 
+## History
+
+The E-Class Coupé returned at the 2009 Geneva Motor Show after two generations of the CLK. Mercedes-Benz gave the C207 one of the defining features of its earlier large coupés. Lowering all four side windows left a continuous opening from the windscreen pillar to the rear quarter, with no fixed centre pillar in the way.
+
+The smooth roofline also helped the car through the air. The most aerodynamic version achieved a drag coefficient of **0.24**. The range included the E 250 CDI, whose four-cylinder diesel used two-stage turbocharging, alongside six-cylinder engines and the V8-powered E 500.
+
+For 2013 Mercedes-Benz redesigned the nose. A single lens on each side enclosed lighting elements that still suggested the four separate headlamps of the earlier cars. The arrival of the twin-turbocharged V6 E 400 broadened the petrol range. Both the original and facelifted coupés are represented here.
+
 ## Installation
 
 1. [Download 900000207.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-C207/raw/refs/heads/main/production/900000207.zip).
